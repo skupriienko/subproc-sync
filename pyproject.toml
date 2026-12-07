@@ -1,0 +1,62 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "subprocessor-iac-trust-sync"
+version = "0.1.0"
+description = "Terraform/OpenTofu Plan & Provider Subprocessor Detector, GDPR Art. 28 DPA Notice-Window Timer, and Trust-Center Diff Sync"
+readme = "README.md"
+authors = [
+  { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
+]
+license = "Apache-2.0"
+requires-python = ">=3.11"
+keywords = [
+  "terraform",
+  "opentofu",
+  "gdpr",
+  "subprocessor",
+  "dpa",
+  "trust-center",
+  "iac",
+  "compliance"
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Security",
+  "Typing :: Typed"
+]
+dependencies = []
+
+[project.scripts]
+subprocessor-iac-trust-sync = "subprocessor_iac_trust_sync.cli:main"
+subprocessor-iac-trust-sync-mcp = "subprocessor_iac_trust_sync.mcp_server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+subprocessor_iac_trust_sync = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_unused_configs = true
