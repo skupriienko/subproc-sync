@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from subprocessor_iac_trust_sync import (
+from subproc_sync import (
     PROVIDER_SUBPROCESSOR_CATALOG,
     DetectedSubprocessor,
     TrustCenterEntry,

@@ -6,8 +6,8 @@ import io
 import json
 from pathlib import Path
 
-from subprocessor_iac_trust_sync.cli import main as cli_main
-from subprocessor_iac_trust_sync.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
+from subproc_sync.cli import main as cli_main
+from subproc_sync.mcp_server import MCP_PROTOCOL_VERSION, serve_stdio
 
 
 def test_integration_cli_end_to_end(tmp_path: Path) -> None:

@@ -1,4 +1,4 @@
-subprocessor-iac-trust-sync
+subproc-sync
 Copyright 2026 Serhii Kupriienko
 
 This product includes software developed for Terraform/OpenTofu Plan and

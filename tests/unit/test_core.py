@@ -7,7 +7,7 @@ import hmac
 
 import pytest
 
-from subprocessor_iac_trust_sync import (
+from subproc_sync import (
     DetectedSubprocessor,
     TrustCenterEntry,
     check_license,

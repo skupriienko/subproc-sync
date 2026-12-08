@@ -4,8 +4,8 @@ from __future__ import annotations
 
 import json
 
-from subprocessor_iac_trust_sync import detect_hcl_subprocessors, detect_plan_subprocessors
-from subprocessor_iac_trust_sync.mcp_server import MAX_FRAME_BYTES, handle_request
+from subproc_sync import detect_hcl_subprocessors, detect_plan_subprocessors
+from subproc_sync.mcp_server import MAX_FRAME_BYTES, handle_request
 
 
 def test_fuzz_empty_and_malformed_plans_never_crash() -> None:

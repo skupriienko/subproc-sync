@@ -3,9 +3,9 @@ requires = ["setuptools>=61.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "subprocessor-iac-trust-sync"
-version = "0.1.0"
-description = "Terraform/OpenTofu Plan & Provider Subprocessor Detector, GDPR Art. 28 DPA Notice-Window Timer, and Trust-Center Diff Sync"
+name = "subproc-sync"
+version = "0.1.1"
+description = "Catch undeclared shadow subprocessors in Terraform/OpenTofu plans before deploy — GDPR Art. 28 DPA notice-window timer and Trust-Center diff sync."
 readme = "README.md"
 authors = [
   { name = "Serhii Kupriienko", email = "61395455+skupriienko@users.noreply.github.com" }
@@ -36,14 +36,19 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-subprocessor-iac-trust-sync = "subprocessor_iac_trust_sync.cli:main"
-subprocessor-iac-trust-sync-mcp = "subprocessor_iac_trust_sync.mcp_server:main"
+subproc-sync = "subproc_sync.cli:main"
+subproc-sync-mcp = "subproc_sync.mcp_server:main"
+
+[project.urls]
+Homepage = "https://github.com/skupriienko/subproc-sync"
+Repository = "https://github.com/skupriienko/subproc-sync.git"
+Issues = "https://github.com/skupriienko/subproc-sync/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
-subprocessor_iac_trust_sync = ["py.typed"]
+subproc_sync = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

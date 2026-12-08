@@ -1,4 +1,4 @@
-"""Open-core dual-contour license guard for subprocessor-iac-trust-sync."""
+"""Open-core dual-contour license guard for subproc-sync."""
 
 from __future__ import annotations
 

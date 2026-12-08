@@ -1,4 +1,4 @@
-"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for subprocessor-iac-trust-sync."""
+"""MCP 2026-07-28 stdio JSON-RPC 2.0 server for subproc-sync."""
 
 from __future__ import annotations
 
@@ -146,7 +146,7 @@ def handle_request(raw_line: str) -> dict[str, Any] | None:
                 "protocolVersion": MCP_PROTOCOL_VERSION,
                 "capabilities": {"tools": {"listChanged": False}},
                 "serverInfo": {
-                    "name": "subprocessor-iac-trust-sync-mcp",
+                    "name": "subproc-sync-mcp",
                     "version": __version__,
                 },
             },
@@ -202,7 +202,7 @@ def serve_stdio(stdin: TextIO = sys.stdin, stdout: TextIO = sys.stdout) -> int:
 
 
 def main() -> int:
-    """Entrypoint for subprocessor-iac-trust-sync-mcp."""
+    """Entrypoint for subproc-sync-mcp."""
     return serve_stdio()
 
 

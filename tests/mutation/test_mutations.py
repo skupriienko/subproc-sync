@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import pytest
 
-from subprocessor_iac_trust_sync import (
+from subproc_sync import (
     DetectedSubprocessor,
     TrustCenterEntry,
     detect_plan_subprocessors,

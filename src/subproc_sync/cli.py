@@ -1,4 +1,4 @@
-"""CLI entrypoint for subprocessor-iac-trust-sync."""
+"""CLI entrypoint for subproc-sync."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ from .models import TrustCenterEntry
 
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
-        prog="subprocessor-iac-trust-sync",
+        prog="subproc-sync",
         description="IaC Subprocessor Detector, GDPR Art. 28 Notice Timer & Trust-Center Diff",
     )
     sub = parser.add_subparsers(dest="command", required=True)
