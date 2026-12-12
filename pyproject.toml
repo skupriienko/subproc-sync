@@ -1,10 +1,10 @@
 [build-system]
-requires = ["setuptools>=61.0"]
+requires = ["setuptools>=75.0.0"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "subproc-sync"
-version = "0.1.1"
+version = "0.1.2"
 description = "Catch undeclared shadow subprocessors in Terraform/OpenTofu plans before deploy — GDPR Art. 28 DPA notice-window timer and Trust-Center diff sync."
 readme = "README.md"
 authors = [
