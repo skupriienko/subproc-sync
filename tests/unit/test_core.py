@@ -76,9 +76,7 @@ def test_diff_trust_center_in_sync_and_drift() -> None:
 
 
 def test_evaluate_dpa_notice_window() -> None:
-    ok = evaluate_dpa_notice_window(
-        "2026-12-01T00:00:00Z", "2027-01-05T00:00:00Z", window_days=30
-    )
+    ok = evaluate_dpa_notice_window("2026-12-01T00:00:00Z", "2027-01-05T00:00:00Z", window_days=30)
     assert ok.compliant is True
     assert ok.days_shortfall == 0.0
 

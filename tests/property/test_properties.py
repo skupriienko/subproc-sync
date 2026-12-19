@@ -31,8 +31,6 @@ def test_property_diff_identity_is_in_sync() -> None:
 
 
 def test_property_notice_window_boundary_exact_30_days() -> None:
-    res = evaluate_dpa_notice_window(
-        "2026-12-01T00:00:00Z", "2026-12-31T00:00:00Z", window_days=30
-    )
+    res = evaluate_dpa_notice_window("2026-12-01T00:00:00Z", "2026-12-31T00:00:00Z", window_days=30)
     assert res.compliant is True
     assert res.actual_days == 30.0

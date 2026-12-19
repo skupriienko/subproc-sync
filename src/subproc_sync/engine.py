@@ -146,16 +146,10 @@ def diff_trust_center(
 ) -> TrustCenterDiffResult:
     """Compare detected IaC subprocessors against declared Trust-Center entries."""
     det_by_prov: dict[str, DetectedSubprocessor] = {d.provider: d for d in detected}
-    dec_by_prov: dict[str, TrustCenterEntry] = {
-        e.provider.strip().lower(): e for e in declared
-    }
+    dec_by_prov: dict[str, TrustCenterEntry] = {e.provider.strip().lower(): e for e in declared}
 
-    added = tuple(
-        det_by_prov[p] for p in sorted(det_by_prov) if p not in dec_by_prov
-    )
-    removed = tuple(
-        dec_by_prov[p] for p in sorted(dec_by_prov) if p not in det_by_prov
-    )
+    added = tuple(det_by_prov[p] for p in sorted(det_by_prov) if p not in dec_by_prov)
+    removed = tuple(dec_by_prov[p] for p in sorted(dec_by_prov) if p not in det_by_prov)
     region_drift: list[dict[str, str]] = []
     for p in sorted(set(det_by_prov) & set(dec_by_prov)):
         det_reg = det_by_prov[p].region.strip()

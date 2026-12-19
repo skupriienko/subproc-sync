@@ -22,7 +22,9 @@ SAMPLE_PLAN = {
 }
 
 DECLARED_TRUST_CENTER = [
-    TrustCenterEntry(provider="aws", legal_name="Amazon Web Services EMEA SARL", region="eu-central-1"),
+    TrustCenterEntry(
+        provider="aws", legal_name="Amazon Web Services EMEA SARL", region="eu-central-1"
+    ),  # noqa: E501
 ]
 
 
